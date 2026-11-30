@@ -98,21 +98,6 @@
       text-wrap: pretty;
     }
 
-    .domain {
-      display: inline-block;
-      max-width: 100%;
-      margin-top: 32px;
-      padding: 11px 17px;
-      overflow-wrap: anywhere;
-      border: 1px solid rgb(255 250 243 / 35%);
-      border-radius: 999px;
-      background: rgb(255 250 243 / 11%);
-      color: var(--white);
-      font-size: .9rem;
-      letter-spacing: .025em;
-      backdrop-filter: blur(8px);
-    }
-
     footer {
       position: fixed;
       z-index: 1;
@@ -144,17 +129,8 @@
     <p class="eyebrow">Một khởi đầu mới</p>
     <h1>Sắp ra mắt</h1>
     <p class="message">Chúng tôi đang chuẩn bị những điều thật đặc biệt. Tên miền mới sẽ sớm hoạt động — hãy quay lại trong ít ngày tới nhé!</p>
-    <div class="domain" id="domain" hidden></div>
   </main>
   <footer><strong>© 2026 DUNGLH. All rights reserved</strong></footer>
-  <script>
-    const hostname = window.location.hostname;
-    const domain = document.getElementById('domain');
-    if (hostname && hostname !== 'localhost') {
-      domain.textContent = hostname;
-      domain.hidden = false;
-    }
-  </script>
 </body>
 </html>
 
